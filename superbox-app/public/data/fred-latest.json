@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-10",
-  "fetchedAt": 1796868229967,
+  "asOf": "2026-12-11",
+  "fetchedAt": 1796954600931,
   "source": "fred-live",
   "series": {
     "DFF": {
@@ -8,7 +8,7 @@
       "name": "联邦基金利率",
       "value": 3.89,
       "unit": "%",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "change1": 0,
       "change1y": 0.25,
       "freq": "d"
@@ -16,51 +16,51 @@
     "DGS2": {
       "id": "DGS2",
       "name": "2 年期美债",
-      "value": 4.83,
+      "value": 4.78,
       "unit": "%",
-      "date": "2026-12-08",
-      "change1": 0.04,
-      "change1y": 1.27,
+      "date": "2026-12-09",
+      "change1": -0.05,
+      "change1y": 1.21,
       "freq": "d"
     },
     "DGS10": {
       "id": "DGS10",
       "name": "10 年期美债",
-      "value": 5.01,
+      "value": 4.92,
       "unit": "%",
-      "date": "2026-12-08",
-      "change1": 0,
-      "change1y": 0.87,
+      "date": "2026-12-09",
+      "change1": -0.09,
+      "change1y": 0.75,
       "freq": "d"
     },
     "DGS30": {
       "id": "DGS30",
       "name": "30 年期美债",
-      "value": 5.38,
+      "value": 5.31,
       "unit": "%",
-      "date": "2026-12-08",
-      "change1": 0.01,
-      "change1y": 0.59,
+      "date": "2026-12-09",
+      "change1": -0.07,
+      "change1y": 0.5,
       "freq": "d"
     },
     "T10Y2Y": {
       "id": "T10Y2Y",
       "name": "10Y-2Y 利差",
-      "value": 0.14,
+      "value": 0.15,
       "unit": "%",
-      "date": "2026-12-09",
-      "change1": -0.04,
-      "change1y": -0.46,
+      "date": "2026-12-10",
+      "change1": 0.01,
+      "change1y": -0.42,
       "freq": "d"
     },
     "T10YIE": {
       "id": "T10YIE",
       "name": "10Y 通胀盈亏平衡",
-      "value": 2.11,
+      "value": 2.13,
       "unit": "%",
-      "date": "2026-12-09",
-      "change1": -0.02,
-      "change1y": -0.15,
+      "date": "2026-12-10",
+      "change1": 0.02,
+      "change1y": -0.13,
       "freq": "d"
     },
     "SOFR": {
@@ -68,9 +68,9 @@
       "name": "隔夜担保融资利率",
       "value": 3.91,
       "unit": "%",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "change1": 0,
-      "change1y": -0.01,
+      "change1y": -0.02,
       "freq": "d"
     },
     "IORB": {
@@ -78,29 +78,29 @@
       "name": "准备金利率(走廊上沿)",
       "value": 4.15,
       "unit": "%",
-      "date": "2026-12-10",
-      "change1": 0.25,
+      "date": "2026-12-11",
+      "change1": 0,
       "change1y": 0.5,
       "freq": "d"
     },
     "CPIAUCSL": {
       "id": "CPIAUCSL",
       "name": "CPI 总指数",
-      "value": 337.476,
+      "value": 337.196,
       "unit": "index",
-      "date": "2026-10-01",
-      "change1": 1.178,
-      "change1y": 12.413,
+      "date": "2026-11-01",
+      "change1": -0.28,
+      "change1y": 11.165,
       "freq": "m"
     },
     "CPILFESL": {
       "id": "CPILFESL",
       "name": "核心 CPI 指数",
-      "value": 339.9,
+      "value": 340.732,
       "unit": "index",
-      "date": "2026-10-01",
-      "change1": 1.004,
-      "change1y": 8.857,
+      "date": "2026-11-01",
+      "change1": 0.832,
+      "change1y": 8.918,
       "freq": "m"
     },
     "PCEPI": {
@@ -146,11 +146,11 @@
     "WALCL": {
       "id": "WALCL",
       "name": "Fed 资产负债表",
-      "value": 6737.773,
+      "value": 6743.107,
       "unit": "B",
-      "date": "2026-12-02",
-      "change1": 5.729,
-      "change1y": 198.47,
+      "date": "2026-12-09",
+      "change1": 5.334,
+      "change1y": 186.246,
       "freq": "w"
     },
     "UNRATE": {
@@ -206,24 +206,24 @@
     "MORTGAGE30US": {
       "id": "MORTGAGE30US",
       "name": "30 年期固定房贷利率",
-      "value": 7.21,
+      "value": 7.23,
       "unit": "%",
-      "date": "2026-12-03",
-      "change1": 0,
-      "change1y": 0.99,
+      "date": "2026-12-10",
+      "change1": 0.02,
+      "change1y": 1.02,
       "freq": "w"
     }
   },
   "derived": {
     "cpiYoY": {
-      "value": 3.82,
+      "value": 3.42,
       "unit": "%",
-      "date": "2026-10-01"
+      "date": "2026-11-01"
     },
     "coreCpiYoY": {
-      "value": 2.68,
+      "value": 2.69,
       "unit": "%",
-      "date": "2026-10-01"
+      "date": "2026-11-01"
     },
     "pceYoY": {
       "value": 3.64,
@@ -241,30 +241,30 @@
       "date": "2026-10-01"
     },
     "spread2s10sBps": {
-      "value": 14,
+      "value": 15,
       "unit": "bps",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     "walclVsPeak": {
       "value": 6.74,
       "peak": 8.96,
       "unit": "T",
-      "date": "2026-12-02"
+      "date": "2026-12-09"
     },
     "taylorImplied": {
-      "value": 7.63,
+      "value": 7.03,
       "unit": "%",
       "inputs": {
-        "piPct": 3.82,
+        "piPct": 3.42,
         "piStarPct": 2,
         "outputGapPct": 0.8,
         "rStarPct": 2.5
       }
     },
     "mortgageMonthlyAt500k": {
-      "value": 3397,
+      "value": 3404,
       "unit": "USD",
-      "rate": 7.21
+      "rate": 7.23
     }
   }
 }
