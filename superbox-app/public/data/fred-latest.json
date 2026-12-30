@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29",
-  "fetchedAt": 1798509913551,
+  "asOf": "2026-12-30",
+  "fetchedAt": 1798596165546,
   "source": "fred-live",
   "series": {
     "DFF": {
@@ -8,7 +8,7 @@
       "name": "联邦基金利率",
       "value": 4.14,
       "unit": "%",
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "change1": 0,
       "change1y": 0.5,
       "freq": "d"
@@ -18,9 +18,9 @@
       "name": "2 年期美债",
       "value": 4.85,
       "unit": "%",
-      "date": "2026-12-24",
-      "change1": -0.01,
-      "change1y": 1.37,
+      "date": "2026-12-28",
+      "change1": 0,
+      "change1y": 1.38,
       "freq": "d"
     },
     "DGS10": {
@@ -28,39 +28,39 @@
       "name": "10 年期美债",
       "value": 5.04,
       "unit": "%",
-      "date": "2026-12-24",
-      "change1": 0.01,
-      "change1y": 0.86,
+      "date": "2026-12-28",
+      "change1": 0,
+      "change1y": 0.89,
       "freq": "d"
     },
     "DGS30": {
       "id": "DGS30",
       "name": "30 年期美债",
-      "value": 5.43,
+      "value": 5.44,
       "unit": "%",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "change1": 0.01,
-      "change1y": 0.6,
+      "change1y": 0.65,
       "freq": "d"
     },
     "T10Y2Y": {
       "id": "T10Y2Y",
       "name": "10Y-2Y 利差",
-      "value": 0.19,
+      "value": 0.22,
       "unit": "%",
-      "date": "2026-12-28",
-      "change1": 0,
-      "change1y": -0.49,
+      "date": "2026-12-29",
+      "change1": 0.03,
+      "change1y": -0.46,
       "freq": "d"
     },
     "T10YIE": {
       "id": "T10YIE",
       "name": "10Y 通胀盈亏平衡",
-      "value": 2.17,
+      "value": 2.18,
       "unit": "%",
-      "date": "2026-12-28",
-      "change1": 0,
-      "change1y": -0.07,
+      "date": "2026-12-29",
+      "change1": 0.01,
+      "change1y": -0.05,
       "freq": "d"
     },
     "SOFR": {
@@ -68,9 +68,9 @@
       "name": "隔夜担保融资利率",
       "value": 4.22,
       "unit": "%",
-      "date": "2026-12-24",
-      "change1": 0.03,
-      "change1y": 0.54,
+      "date": "2026-12-28",
+      "change1": 0,
+      "change1y": 0.56,
       "freq": "d"
     },
     "IORB": {
@@ -78,7 +78,7 @@
       "name": "准备金利率(走廊上沿)",
       "value": 4.15,
       "unit": "%",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "change1": 0,
       "change1y": 0.5,
       "freq": "d"
@@ -241,9 +241,9 @@
       "date": "2026-11-01"
     },
     "spread2s10sBps": {
-      "value": 19,
+      "value": 22,
       "unit": "bps",
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     "walclVsPeak": {
       "value": 6.76,
